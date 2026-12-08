@@ -1,0 +1,1 @@
+(Array.isArray(self.webpackChunksafekick_preset_demo)?self.webpackChunksafekick_preset_demo:self.webpackChunksafekick_preset_demo=[]).push([[1305],{1305(){}}]);

@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunksafekick_preset_demo)?self.webpackChunksafekick_preset_demo:self.webpackChunksafekick_preset_demo=[]).push([[520],{520(e,s,k){k.d(s,{createPieServices:()=>r.f});var r=k(2611);k(6088)}}]);
