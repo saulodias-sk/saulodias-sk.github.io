@@ -1,0 +1,15 @@
+{
+  "name": "safekick-preset-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "docusaurus start",
+    "build": "docusaurus build"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@safekick/docusaurus-preset": "https://github.com/saulodias-sk/sk-docusaurus-preset/archive/8007c64651df47fc10406892a11a1f8631fef9f9.tar.gz",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
